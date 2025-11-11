@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <a href="https://image.zhangxinxu.com/image/study/s/hanyun.jpg">图片？</a>
+    <style>
+      [href$="jpg"]::before {
+        content: "";
+        display: block;
+        width: 256px;
+        height: 192px;
+        background: image-set(attr(href));
+        background-size: cover;
+      }
+    </style>
+  </body>
+</html>
